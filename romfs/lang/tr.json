@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "lang": "tr",
+    "name": "Türkçe"
+  },
+  "tabs": {
+    "today": "Bugün",
+    "agenda": "Ajanda",
+    "notes": "Notlar",
+    "analysis": "Analiz"
+  },
+  "weekdays_short": [
+    "Pzt",
+    "Sal",
+    "Çar",
+    "Per",
+    "Cum",
+    "Cmt",
+    "Paz"
+  ],
+  "months": [
+    "Ocak",
+    "Şubat",
+    "Mart",
+    "Nisan",
+    "Mayıs",
+    "Haziran",
+    "Temmuz",
+    "Ağustos",
+    "Eylül",
+    "Ekim",
+    "Kasım",
+    "Aralık"
+  ],
+  "today": {
+    "section_habits": "Alışkanlıklar",
+    "section_agenda": "Ajanda",
+    "section_rollover": "Dünden Kalanlar",
+    "section_daily_note": "Günlük Not",
+    "empty": "Kayıt yok. A veya + ile ekle.",
+    "summary_fmt": "{done}/{total} alışkanlık • {tasks} görev kaldı.",
+    "all_done_fmt": "{done}/{total} alışkanlık • 0 görev kaldı.",
+    "streak_fmt": "{days} gün seri.",
+    "consistency_fmt": "Tutarlılık %{pct}",
+    "rollover_action": "Bugüne al",
+    "skip_label": "İzin"
+  },
+  "agenda": {
+    "empty": "Bu gün için kayıt yok. + ile ekle.",
+    "priority_high": "Yüksek",
+    "priority_normal": "Normal",
+    "recur_none": "Tek seferlik",
+    "recur_daily": "Günlük",
+    "recur_weekly": "Haftalık",
+    "recur_monthly": "Aylık",
+    "defer_tomorrow": "Yarına aktar",
+    "complete": "Tamamla",
+    "cancel": "İptal et"
+  },
+  "notes": {
+    "daily_tab": "Günlük",
+    "all_tab": "Tümü",
+    "inbox_tab": "Gelen Kutusu",
+    "pinned": "Sabit",
+    "empty": "Not yok. X veya + ile yeni blok ekle.",
+    "quick_capture_hint": "Hızlı not...",
+    "blocks_count_fmt": "{count} blok",
+    "checklist_fmt": "{done}/{total} madde",
+    "block_h1": "Başlık 1",
+    "block_h2": "Başlık 2",
+    "block_p": "Paragraf",
+    "block_check": "Kontrol listesi",
+    "block_bullet": "Madde",
+    "block_quote": "Alıntı",
+    "block_divider": "Ayırıcı"
+  },
+  "analysis": {
+    "mode_heatmap": "Isı Haritası",
+    "mode_trend": "30 Günlük Trend",
+    "mode_calendar": "Takvim",
+    "mode_note": "Not Önizleme",
+    "best_streak_fmt": "En iyi: {days} gün",
+    "weekly_dist": "Haftalık Dağılım"
+  },
+  "actions": {
+    "add": "Ekle",
+    "edit": "Düzenle",
+    "delete": "Sil",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "undo": "Geri al",
+    "confirm": "Onayla",
+    "backup": "Yedekle",
+    "export": "Dışa aktar",
+    "settings": "Ayarlar",
+    "exit": "Çıkış"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "theme": "Tema",
+    "theme_paper": "Kağıt",
+    "theme_slate": "Kömür",
+    "accent": "Vurgu Rengi",
+    "day_cutoff": "Gün Bitişi",
+    "sound": "UI Sesleri",
+    "on": "Açık",
+    "off": "Kapalı",
+    "language": "Dil",
+    "backup_done": "Yedek alındı.",
+    "export_done": "Dışa aktarıldı.",
+    "theme_hc": "Yüksek Kontrast",
+    "theme_retro": "Monokrom Retro",
+    "depth_3d": "3D Derinlik",
+    "restore": "Yedekten Geri Yükle",
+    "export_all": "CSV & Markdown Aktar"
+  },
+  "accents": {
+    "sage": "Adaçayı",
+    "terracotta": "Terracotta",
+    "slateblue": "Arduvaz Mavisi",
+    "mustard": "Hardal",
+    "ocean": "Okyanus",
+    "plum": "Erik",
+    "graphite": "Grafit",
+    "copper": "Bakır"
+  },
+  "hints": {
+    "today_bar": "A: İşaretle  Y: Azalt/İzin  X: Hızlı Not  L/R: Gün",
+    "undo_done": "Son işlem geri alındı."
+  },
+  "search": {
+    "title": "Global Arama",
+    "hint": "Alışkanlık, görev veya not ara...",
+    "empty": "Sonuç bulunamadı."
+  }
+}

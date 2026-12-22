@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "lang": "en",
+    "name": "English"
+  },
+  "tabs": {
+    "today": "Today",
+    "agenda": "Agenda",
+    "notes": "Notes",
+    "analysis": "Analysis"
+  },
+  "weekdays_short": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "months": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "today": {
+    "section_habits": "Habits",
+    "section_agenda": "Agenda",
+    "section_rollover": "Carried Over",
+    "section_daily_note": "Daily Note",
+    "empty": "No entries. Press A or + to add.",
+    "summary_fmt": "{done}/{total} habits • {tasks} tasks left.",
+    "all_done_fmt": "{done}/{total} habits • 0 tasks left.",
+    "streak_fmt": "{days} day streak.",
+    "consistency_fmt": "Consistency {pct}%",
+    "rollover_action": "Move to today",
+    "skip_label": "Skip"
+  },
+  "actions": {
+    "add": "Add",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "undo": "Undo",
+    "confirm": "Confirm",
+    "backup": "Backup",
+    "export": "Export",
+    "settings": "Settings",
+    "exit": "Exit"
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": "Theme",
+    "theme_paper": "Paper",
+    "theme_slate": "Slate",
+    "accent": "Accent",
+    "day_cutoff": "Day Cutoff",
+    "sound": "UI Sounds",
+    "on": "On",
+    "off": "Off",
+    "language": "Language",
+    "backup_done": "Backup saved.",
+    "export_done": "Export complete.",
+    "theme_hc": "High Contrast",
+    "theme_retro": "Retro Mono",
+    "depth_3d": "3D Depth",
+    "restore": "Restore Backup",
+    "export_all": "Export CSV & Markdown"
+  },
+  "search": {
+    "title": "Global Search",
+    "hint": "Search habits, agenda or notes...",
+    "empty": "No results."
+  }
+}
